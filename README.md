@@ -6,7 +6,6 @@ Aspiring Software Engineer focused on open source, problem solving, and building
 
 ## About
 
-- Working towards **GSoC 2026**
 - Learning and contributing to open source projects  
 - Currently focused on **C++**, **Python**, and **Data Structures & Algorithms**
 
