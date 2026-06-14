@@ -1,4 +1,4 @@
-# Hi, I'm Jay Soni
+# Hi, I'm **Jay Soni**
 
 Aspiring Software Engineer focused on open source, problem solving, and building strong fundamentals in computer science.
 
@@ -7,7 +7,7 @@ Aspiring Software Engineer focused on open source, problem solving, and building
 ## About
 
 - Learning and contributing to open source projects  
-- Currently focused on **C++**, **Python**, and **Data Structures & Algorithms**
+- Currently focused on **C++** and **Data Structures & Algorithms**
 
 ---
 
@@ -22,7 +22,7 @@ Aspiring Software Engineer focused on open source, problem solving, and building
 
 ## Tech Stack
 
-C, C++, Python  
+Python, C++, C, Html, CSS   
 
 ---
 
