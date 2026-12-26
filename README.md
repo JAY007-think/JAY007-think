@@ -1,139 +1,57 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=190&section=header&text=JAY%20SONI&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20DSA%20%7C%20Open%20Source&descAlignY=60&descSize=17" width="100%"/>
+<h1>JAY SONI</h1>
 
-<br/>
+<p><strong> Aspiring Software Engineer  ·  Open Source Contributor </strong></p>
 
-<a href="https://www.linkedin.com/in/jayz-tech/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/u/JAYzTech/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-<a href="https://github.com/JAY007-think">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<p>
+  <a href="https://www.linkedin.com/in/jayz-tech/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/JAYzTech/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="mailto:jaysoni9549@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-</div>
+<p>
+  Computer Science student interested in software engineering, problem solving, and building reliable software. I enjoy exploring established codebases, contributing improvements, and learning through practical engineering work.
+</p>
+---
 
-<br/>
+## Experience
 
-<div align="center">
+| Organization | Contribution | Pull Request |
+|---|---|---|
+| **[Python Holidays](https://github.com/vacanza/holidays)** | Gujarati localization — Nepal | [#4717](https://github.com/vacanza/holidays/pull/4717) · Merged |
+| | Hindi localization — Iraq | [#4560](https://github.com/vacanza/holidays/pull/4560) · Merged |
+| | Moldova test-suite migration | [#4460](https://github.com/vacanza/holidays/pull/4460) · Merged |
+| | Hindi localization — Singapore | [#4439](https://github.com/vacanza/holidays/pull/4439) · Merged |
+| | Hindi localization — Trinidad & Tobago | [#4408](https://github.com/vacanza/holidays/pull/4408) · Merged |
+| | Gujarati localization — United States | [#4780](https://github.com/vacanza/holidays/pull/4780) · Open |
+| | Exception handling in holiday utilities | [#4516](https://github.com/vacanza/holidays/pull/4516) · Open |
+| **[Zulip](https://github.com/zulip/zulip)** | REST API documentation and OpenAPI specification | [#38538](https://github.com/zulip/zulip/pull/38538) · Merged |
 
-### CS Student building toward Software Engineering
+## Selected Projects
 
-**C++ · Data Structures & Algorithms · Open Source**
+| Project | Description | Technologies |
+|---|---|---|
+| [Drone Delivery Management System](https://github.com/JAY007-think/Drone-Delivery-Management-System) | Modular application for customer, drone, order and delivery management, with persistent records. | C++ · OOP · File Handling |
+| [Canteen Meal-Plan & Token Ledger](https://github.com/JAY007-think/Canteen-Meal-Plan-Token-Ledger) | Meal-plan management, token generation, balance validation and transaction history. | C++ · OOP · File Handling |
 
-</div>
+## Technical Skills
 
-<br/>
+- **Languages:** C++, Python, JavaScript
+- **Computer Science:** Data Structures & Algorithms, Object-Oriented Programming
+- **Tools:** Git, GitHub, Linux
+- **Testing:** pytest, Automated Testing
+- **Interests:** Software Engineering, Backend Development, Open Source
 
-<table align="center">
-<tr>
-<td align="center" width="33%">
+## Education
 
-### 🧠 Problem Solving
-
-DSA
-C++
-LeetCode
-
-</td>
-
-<td align="center" width="33%">
-
-### ⚙️ Engineering
-
-Projects
-OOP
-Git & GitHub
-
-</td>
-
-<td align="center" width="33%">
-
-### 🌍 Open Source
-
-Zulip
-Oppia
-Real Codebases
-
-</td>
-</tr>
-</table>
+**B.Tech, Computer Science & Engineering**  
+Arya College of Engineering · Rajasthan Technical University
 
 ---
 
-## 🌍 Open Source
-
-Contributing to real-world codebases and learning through production workflows.
-
-### Zulip
-
-Worked on **REST API documentation, OpenAPI specifications, schemas, and test workflows**.
-
-* [`/realm/domains` API documentation](https://github.com/zulip/zulip/pull/38538)
-* [`POST /bots` API documentation](https://github.com/zulip/zulip/pull/38716)
-
-### Oppia
-
-* [Acceptance-test infrastructure contribution](https://github.com/oppia/oppia/pull/25448)
-
----
-
-## 🧩 Selected Work
-
-| Project                                                                                              | Focus                           |
-| ---------------------------------------------------------------------------------------------------- | ------------------------------- |
-| [Drone Delivery Management System](https://github.com/JAY007-think/Drone-Delivery-Management-System) | C++ · OOP · File Handling       |
-| [Project Jarvis](https://github.com/JAY007-think/Project-Jarvis)                                     | Python · APIs · Voice Assistant |
-
----
-
-## 🛠️ Core Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,python,git,github,linux,vscode"/>
-
-</div>
-
----
-
-## 🧠 Problem Solving
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/Practice%20on-LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)](https://leetcode.com/u/JAYzTech/)
-
-</div>
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=JAY007-think&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"/>
-
-<img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=JAY007-think&hide_border=true&theme=transparent"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JAY007-think&theme=github-compact&hide_border=true&area=true" width="95%"/>
-
-</div>
-
----
-
-<div align="center">
-
-### Build. Solve. Contribute.
-
-[LinkedIn](https://www.linkedin.com/in/jayz-tech/) · [LeetCode](https://leetcode.com/u/JAYzTech/) · [GitHub](https://github.com/JAY007-think/)
-
-<br/>
-
-<sub>Last updated: August 2026</sub>
-
-</div>
+<p align="center">
+  <a href="https://github.com/JAY007-think">
+    <img src="https://komarev.com/ghpvc/?username=JAY007-think&style=flat&color=blue" alt="Profile views"/>
+  </a>
+</p>
